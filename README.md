@@ -22,3 +22,15 @@ Source: Kaggle
 pip install -r requirements.txt
 streamlit run app.py
 
+Place your cursor **below the last triple backticks**.
+
+---
+
+### Step 3: Add the Live Dashboard section manually
+
+Paste **this exactly** at the bottom:
+
+```markdown
+## Live Dashboard
+(https://dc-bike-app-dashboard-sf9j4i5gasut7y8aftrytt.streamlit.app/)
+
